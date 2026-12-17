@@ -42,7 +42,7 @@ Faço ferramentas de linha de comando para dar uma **segunda vida a celulares An
 </div>
 
 <!--RELEASE:START-->
-**Última release do headless-lab:** [v1.1.0](https://github.com/C4-Labs/headless-lab/releases/tag/v1.1.0) · 10/12/2026
+**Última release do headless-lab:** [v1.2.0](https://github.com/C4-Labs/headless-lab/releases/tag/v1.2.0) · 16/12/2026
 <!--RELEASE:END-->
 
 <img src="assets/divider.svg" alt="" width="100%" height="6">
